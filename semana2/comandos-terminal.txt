@@ -4,6 +4,9 @@ cd semana2
 touch preguntas-semana2.txt
 touch comandos-terminal.txt
 touch reflexion-semana2.txt
+cd programadores-para-la-paz
+git status
 git add .
-git commit -m "mis cambios"
+git commit -m "agrego archivos semana 2"
 git push
+git clone
